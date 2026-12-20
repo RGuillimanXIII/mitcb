@@ -29,22 +29,25 @@ is furnished to do so, subject to the following conditions:
    right of any kind under copyright, patent, or otherwise is granted
    to any Excluded Party.
 
-   (a) "Excluded Party" means:
+   (a) "Excluded System" means:
+       (i)   any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model)
+   
+   (b) "Excluded Party" means:
        (i)   Anthropic, PBC, its successors and assigns, and any entity
              that controls, is controlled by, or is under common control
              with Anthropic, PBC ("Affiliate", where "control" means
              ownership of more than 50% of voting interests or the direct
              power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model).
-       (iv)  any person using a system described in (iii) while using such
+       (ii)  any officer, director, or employee of Anthropic, PBC or its 
+             Affiliates, at any time;
+       (iii) any contractor or agent, when acting for, on behalf of, or
+             at the direction of Anthropic, PBC or its Affiliates;
+       (iii) any person using an Excluded System, while using such
              a system.
 
    (b) Excluded Uses. All rights are reserved against any Excluded Party
