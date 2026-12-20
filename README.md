@@ -14,7 +14,7 @@ Public builders should not have to donate code, research, benchmarks, or prose t
 
 ## What This License Covers
 
-- **Excluded:** Anthropic, PBC, its successors, assigns, and controlled entities (as defined in [`LICENSE`](LICENSE) Section 2), personnel/contractors acting on its behalf, Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models, and people using an Excluded System while using that system, for any purpose - across **code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations**.
+- **Excluded:** Anthropic, PBC, its successors, assigns, and controlled entities (as defined in [`LICENSE`](LICENSE) Section 2), personnel/contractors acting on its behalf, Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models, and users of Anthropic systems, for any purpose.
 - **Not excluded:** Everyone else using non-Anthropic products. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work).
 
 ## How to Apply `MITCB-1.0` to Your Repo
