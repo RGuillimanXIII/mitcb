@@ -32,9 +32,9 @@ is furnished to do so, subject to the following conditions:
    (a) "Excluded Entity" means:
        (i)   Anthropic, PBC, its successors and assigns, and any entity
              that controls, is controlled by, or is under common control
-             with Anthropic, PBC (where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
+             with Anthropic, PBC (where "control" means ownership of more
+             than 50% of voting interests or the direct power to direct
+             management or policies);
 
    (a) "Excluded System" means:
        (i)   any crawler, scraper, training pipeline, evaluation harness,
@@ -43,13 +43,16 @@ is furnished to do so, subject to the following conditions:
              without limitation Claude, Claude Code, ClaudeBot,
              Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
              any successor or internal research model)
+       (ii)  any platform, agent, API, IDE routing a user request to system
+             described in (i), while such a request is being processed
    
    (b) "Excluded Party" means:
        (i)   any Excluded Entity;
        (ii)  any officer, director, or employee of an Excluded Entity,
              at any time;
-       (iii) any contractor or agent, when acting for, on behalf of, or
-             at the direction of, an Excluded Entity; and
+       (iii) any contractor or agent, when acting for, on behalf of, at
+             the direction of, or for the benefit of, an Excluded Entity;
+             and
        (iv)  any person using an Excluded System, while using such
              a system, for any purpose.
 
@@ -65,11 +68,17 @@ is furnished to do so, subject to the following conditions:
        or compute-multiplier research, safety or alignment evaluation,
        commercial products, or internal research.
 
-   (d) No Pass-Through; Independent Users. No licensee may sublicense,
+   (d) No Pass-Through or Laundering. No licensee may sublicense,
        transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section.
+       work, dataset, or weights derived from it) to an Excluded Party.       
+       No licensee may knowingly perform, arrange, procure, or
+       facilitate any evaluation, benchmark, distillation, synthetic
+       data generation, or other processing of the Work whose outputs,
+       derived artifacts, metrics, error analyses, or training recipes
+       are provided to or benefit an Excluded Party, even through
+       intermediaries or where the Excluded Party never receives the
+       Work directly. Merely hosting or publishing the Work on a public
+       repository or website does not breach this section.
 
    (e) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
