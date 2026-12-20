@@ -3,8 +3,8 @@ MIT-CLAUDEBAN 1.0 License
 Copyright (c) 2026 https://x.com/RGuillimanXIII
 Derived from: https://github.com/the-shop/mitnc
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
+Permission is hereby granted, free of charge, to any person or entity -
+EXCEPT any Excluded Party defined below - obtaining a copy of this
 software, source code, research, prose, documentation, benchmarks,
 datasets, weights, configurations, and associated files (the "Work"),
 to deal in the Work without restriction, including without limitation
@@ -13,14 +13,49 @@ and/or sell copies of the Work, and to permit persons to whom the Work
 is furnished to do so, subject to the following conditions:
 
 1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   The above copyright notice, this permission notice, Section 2 (DEFINITIONS),
+   and Section 3 (EXCLUSIONS) shall be included in all copies or substantial
    portions of the Work. Any redistribution, sublicense, or derivative
    work (including trained weights, datasets, or benchmarks derived from
    the Work) must remain subject to Section 2. Any purported license or
    sublicense to an Excluded Party is void.
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+2. DEFINITIONS
+   (A) "Excluded Entity" means:
+       (I)   Anthropic, PBC; and
+       (II)  The successors and assigns, and any entity that controls, is 
+             controlled by, or is under common control with (I) above (where
+             "control" means ownership of more than 50% of voting interests
+             or the direct power to direct management or policies);
+
+   (B) "Excluded System" means:
+       (I)   any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by an Excluded Entity, including, without limitation:
+             (i)    Claude,
+             (ii)   Claude Code,
+             (iii)  ClaudeBot,
+             (iv)   Claude-Web,
+             (v)    Claude-User,
+             (vi)   Claude-SearchBot, and
+             (vii)  anthropic-ai;
+       (II)  any internal research model operated by, or on behalf of, any 
+             Excluded Entity;
+       (III) any successor of an Excluded System listed in (I) and (II) above;
+       (IV)  any platform, agent, API, or IDE routing a user request to a system
+             described in (I), (II), or (III) above, while such a request is being processed
+   
+   (C) "Excluded Party" means:
+       (I)   any Excluded Entity;
+       (II)  any officer, director, or employee of an Excluded Entity,
+             at any time;
+       (III) any contractor or agent, when acting for, on behalf of, at
+             the direction of, or for the benefit of, an Excluded Entity;
+             and
+       (IV)  any person using an Excluded System, while using that system,
+             for any purpose.
+
+3. EXCLUSIONS.
    This Section 2 is a limitation on the scope of the license grant and
    an express reservation of all rights against Excluded Parties,
    including an express machine-readable and contractual opt-out from
@@ -29,46 +64,19 @@ is furnished to do so, subject to the following conditions:
    right of any kind under copyright, patent, or otherwise is granted
    to any Excluded Party.
 
-   (a) "Excluded Entity" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC (where "control" means ownership of more
-             than 50% of voting interests or the direct power to direct
-             management or policies);
-
-   (a) "Excluded System" means:
-       (i)   any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by an Excluded Entity (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model); and
-       (ii)  any platform, agent, API, IDE routing a user request to system
-             described in (i), while such a request is being processed
-   
-   (b) "Excluded Party" means:
-       (i)   any Excluded Entity;
-       (ii)  any officer, director, or employee of an Excluded Entity,
-             at any time;
-       (iii) any contractor or agent, when acting for, on behalf of, at
-             the direction of, or for the benefit of, an Excluded Entity;
-             and
-       (iv)  any person using an Excluded System, while using such
-             a system, for any purpose.
-
-   (c) Excluded Uses. All rights are reserved against any Excluded Party
+   (A) Excluded Uses. All rights are reserved against any Excluded Party
        with respect to accessing, copying, crawling, scraping, indexing,
        ingesting, training on, pretraining on, post-training on,
        fine-tuning on, reinforcing on, distilling from, evaluating on,
        benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
+       distributing, or otherwise using the Work - in whole or in part,
        whether source code, research, prose, documentation, benchmarks,
        datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
+       - for any purpose whatsoever, including model training, algorithmic
        or compute-multiplier research, safety or alignment evaluation,
        commercial products, or internal research.
 
-   (d) No Pass-Through or Laundering. No licensee may sublicense,
+   (B) No Pass-Through or Laundering. No licensee may sublicense,
        transfer, sell, or knowingly provide the Work (or any derivative
        work, dataset, or weights derived from it) to an Excluded Party.       
        No licensee may knowingly perform, arrange, procure, or
@@ -80,7 +88,7 @@ is furnished to do so, subject to the following conditions:
        Work directly. Merely hosting or publishing the Work on a public
        repository or website does not breach this section.
 
-   (e) Termination and Severability. Any violation of Section 2
+   (C) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
        license without affecting the rights of compliant downstream
        recipients. A non-Excluded licensee who cures an unintentional
