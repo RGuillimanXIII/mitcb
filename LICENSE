@@ -13,18 +13,19 @@ and/or sell copies of the Work, and to permit persons to whom the Work
 is furnished to do so, subject to the following conditions:
 
 1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, Section 2 (DEFINITIONS),
+   The above copyright notice, Section 1 (NOTICE AND FLOW-DOWN), Section 2 (DEFINITIONS),
    and Section 3 (EXCLUSIONS) shall be included in all copies or substantial
    portions of the Work. Any redistribution, sublicense, or derivative
    work (including trained weights, datasets, or benchmarks derived from
-   the Work) must remain subject to Sections 2 and 3. Any purported license or
+   the Work) must remain subject to Sections 1, 2, and 3 of this license. Any purported license or
    sublicense to an Excluded Party is void.
 
 2. DEFINITIONS.
    (A) "Excluded Entity" means:
-       (I)   Anthropic, PBC; and
+       (I)   The following organization(s):
+             (i) Anthropic, PBC
        (II)  the successors and assigns, and any entity that controls, is
-             controlled by, or is under common control with (I) above (where
+             controlled by, or is under common control with any organiation listed in (I) above (where
              "control" means ownership of more than 50% of voting interests
              or the direct power to direct management or policies).
 
@@ -42,20 +43,20 @@ is furnished to do so, subject to the following conditions:
        (II)  any internal research model operated by, or on behalf of, any
              Excluded Entity;
        (III) any successor of an Excluded System listed in (I) and (II) above;
-       (IV)  any platform, agent, API, or IDE routing a user request to a system
+       (IV)  any platform, agent, API, or IDE routing a user request to an Excluded System
              described in (I), (II), or (III) above,
              while such a request is being processed.
 
    (C) "Excluded Party" means:
        (I)   any Excluded Entity;
        (II)  any officer, director, or employee of an Excluded Entity,
-             at any time;
+             at any time, for the duration of their service with the Excluded Entity;
        (III) any contractor or agent, when acting for, on behalf of, at
              the direction of, or for the benefit of, an Excluded Entity;
              and
        (IV)  any person using an Excluded System, while using that system,
              for any purpose.
-
+             
 3. EXCLUSIONS.
    This Section 3 is a limitation on the scope of the license grant and
    an express reservation of all rights against Excluded Parties,
