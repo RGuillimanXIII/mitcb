@@ -43,7 +43,8 @@ is furnished to do so, subject to the following conditions:
              Excluded Entity;
        (III) any successor of an Excluded System listed in (I) and (II) above;
        (IV)  any platform, agent, API, or IDE routing a user request to a system
-             described in (I), (II), or (III) above, while such a request is being processed.
+             described in (I), (II), or (III) above,
+             while such a request is being processed.
 
    (C) "Excluded Party" means:
        (I)   any Excluded Entity;
