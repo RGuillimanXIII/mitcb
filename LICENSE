@@ -42,7 +42,7 @@ is furnished to do so, subject to the following conditions:
              or controlled by an Excluded Entity (including
              without limitation Claude, Claude Code, ClaudeBot,
              Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model)
+             any successor or internal research model); and
        (ii)  any platform, agent, API, IDE routing a user request to system
              described in (i), while such a request is being processed
    
